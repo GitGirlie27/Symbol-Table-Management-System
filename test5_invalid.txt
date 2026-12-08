@@ -1,0 +1,4 @@
+int f(int x) { return x; }
+int r = f(1, 2);
+int q = 5
+q = 1;

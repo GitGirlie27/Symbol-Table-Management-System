@@ -1,0 +1,4 @@
+int n;
+n = 2.5;
+bool ok = 1;
+n = m + 1;

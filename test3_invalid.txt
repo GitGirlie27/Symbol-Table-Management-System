@@ -1,0 +1,4 @@
+int a;
+int a;
+y = 5;
+int 9z;
