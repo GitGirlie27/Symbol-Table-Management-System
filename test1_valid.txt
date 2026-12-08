@@ -1,0 +1,6 @@
+int a = 5;
+float b;
+b = a + 2.5;
+{
+  float a = 1.5;
+}

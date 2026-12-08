@@ -1,0 +1,4 @@
+int add(int x, int y) { return x + y; }
+int i = 0;
+while (i < 3) { i = add(i, 1); }
+if (i == 3) i = 0; else i = 1;
